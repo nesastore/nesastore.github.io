@@ -315,15 +315,15 @@ const APPS = [
     responseTime: '-'
   },
   technical: {
-    version: '0.8.9',
+    version: '1.0',
     size: '73 MB', // Ganti dengan ukuran file asli
     updated: '11 November 2026',
-    requires: 'Android 8.0+ / Web Browser',
+    requires: 'Android 8.0+',
     license: 'Gratis',
     languages: 'Bahasa Indonesia',
     ageRating: '3+ (Semua umur)'
   },
-  apkUrl: 'https://github.com/Ramaa-linux/voltar_app/releases/download/rilis/EduVolt.apk' 
+  apkUrl: 'https://github.com/Ramaa-linux/voltar_app/releases/download/riliss/eduvolt.apk' 
 }
 ];
 
