@@ -316,7 +316,7 @@ const APPS = [
   },
   technical: {
     version: '1.0',
-    size: '73 MB', // Ganti dengan ukuran file asli
+    size: '73 MB', // 
     updated: '11 November 2026',
     requires: 'Android 8.0+',
     license: 'Gratis',
@@ -324,7 +324,77 @@ const APPS = [
     ageRating: '3+ (Semua umur)'
   },
   apkUrl: 'https://github.com/Ramaa-linux/voltar_app/releases/download/riliss/eduvolt.apk' 
-}
+},
+   /* ------------------------------------------------------------------ 6 */
+  {
+    id: 'outdoorly',
+    name: 'Outdoorly',
+    tagline: 'Explore more, own less.',
+    category: 'Produktivitas',
+    rating: 0,
+    ratingCount: 0,
+    downloads: '0',
+    icon: 'img/asset/icon/outdoorly.png',
+    version: '1.0.0',
+    updated: '2026-12-21',
+    size: '57 MB', 
+    apkUrl: 'https://github.com/RizzTex/outdoorly_app/releases/download/teg/outdoorly_app.apk', 
+    theme: { from: '#0F766E', to: '#0D9488', accent: '#F59E0B' },
+    shortDescription:
+      'Aplikasi manajemen rental alat camping & hiking offline-first dengan mode Pelanggan dan Vendor, QRIS, tiket QR, dan inspeksi kondisi alat.',
+    fullDescription: [
+      'Outdoorly adalah aplikasi manajemen rental alat camping dan hiking yang dirancang untuk mempermudah alur penyewaan secara praktis dan terstruktur. Seluruh data tersimpan lokal di perangkat (offline-first berbasis Hive), sehingga transaksi dan katalog tetap bisa dijalankan tanpa koneksi server.',
+      'Dilengkapi fitur perpindahan peran (Role Switcher) di menu profil antara mode Pelanggan dan Penyedia Sewaan (Vendor). Pelanggan dapat memilih alat, menentukan jumlah unit dengan Quantity Stepper, melihat kalkulasi otomatis biaya sewa dan deposit, melakukan simulasi pembayaran QRIS, menyimpan tiket QR digital, hingga menghubungi admin lewat WhatsApp.',
+      'Di sisi Vendor, katalog dan halaman transaksi otomatis berubah menjadi panel operasional: tambah stok baru, edit data alat, pantau daftar sewaan masuk, cocokkan tiket QR, hubungi penyewa via WhatsApp, serta terima pengembalian dengan pemeriksaan foto kondisi fisik, perhitungan denda keterlambatan, pengembalian deposit, dan pembaruan stok otomatis.'
+    ],
+    highlights: [
+      'Dual mode Pelanggan & Penyedia Sewaan (Vendor) langsung dari menu profil',
+      'Order multi-unit (Quantity Stepper) dengan kalkulasi otomatis sewa, deposit & stok',
+      'Simulasi pembayaran QRIS berpenghitung waktu & Tiket QR digital',
+      'Inspeksi pengembalian dengan foto kondisi awal-akhir & kalkulator denda keterlambatan',
+      'Integrasi WhatsApp langsung ke Admin atau Penyewa sesuai mode aktif',
+      'Statistik grafik donat kategori terpopuler & pengingat tenggat kembali otomatis'
+    ],
+    screenshots: [
+      { title: 'Beranda & Ringkasan', caption: 'Pantau sewaan terdekat, jumlah sewa aktif, dan akses cepat.', src: 'img/asset/screenshoot/outdoorly/outdoorly-1.jpg' },
+      { title: 'Katalog Alat', caption: 'Filter kategori alat, tombol Sewa untuk pelanggan, dan Edit untuk vendor.', src: 'img/asset/screenshoot/outdoorly/outdoorly-2.jpg' },
+      { title: 'Form Order & QRIS', caption: 'Pilih jumlah unit, durasi, foto kondisi awal, dan rincian biaya otomatis.', src: 'img/asset/screenshoot/outdoorly/outdoorly-3.jpg' },
+      { title: 'Sewaan & Mode Vendor', caption: 'Tiket QR, WhatsApp, serta inspeksi pengembalian dan denda keterlambatan.', src: 'img/asset/screenshoot/outdoorly/outdoorly-4.jpg' },
+      { title: 'Statistik & Pengingat', caption: 'Visualisasi kategori paling sering disewa dan countdown tenggat kembali.', src: 'img/asset/screenshoot/outdoorly/outdoorly-5.jpg' }
+    ],
+    changelog: [
+      {
+        version: '1.0.0',
+        date: '21 Desember 2026',
+        type: 'Rilis pertama',
+        notes: [
+          'Rilis perdana Outdoorly (Flutter Native, penyimpanan lokal Hive).',
+          'Fitur: katalog & stok otomatis, order multi-unit, QRIS dummy & tiket QR, mode Pelanggan/Vendor, inspeksi foto & denda, WhatsApp, statistik, dan pengingat.'
+        ]
+      }
+    ],
+    developerInfo: {
+      studio: 'Rizky, Genta & Ryan',
+      founder: 'Rizky, Genta, Ryan',
+      founded: '2026',
+      location: 'Surabaya, Indonesia',
+      website: '-',
+      email: '-',
+      team: '3 orang',
+      appsPublished: 1,
+      responseTime: '-'
+    },
+    technical: {
+      version: '1.0.0',
+      size: '45 MB', // Ganti dengan ukuran file APK asli
+      updated: '21 Desember 2026',
+      requires: 'Android 8.0+',
+      license: 'Gratis',
+      languages: 'Bahasa Indonesia',
+      ageRating: '3+ (Semua umur)'
+    }
+  }
+   
 ];
 
 /* ------------------------------------------------------------------ Indeks bantu */
